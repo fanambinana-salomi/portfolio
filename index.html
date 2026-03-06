@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fidinirina Salomi - Portfolio</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+
+</head>
+<body class="bg-gradient-to-b from-sky-50 via-white to-indigo-50 text-gray-800">
+    <nav class="bg-white/80 backdrop-blur border-b border-sky-100 shadow-sm fixed w-full z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <a href="#accueil" class="font-semibold tracking-tight text-gray-900 hover:text-indigo-600 transition-colors">
+                    Fidinirina
+                </a>
+
+                <ul class="hidden md:flex items-center gap-8">
+                    <li><a href="#accueil" class="text-gray-800 hover:text-indigo-500 transition-colors">Accueil</a></li>
+                    <li><a href="#a-propos" class="text-gray-800 hover:text-indigo-500 transition-colors">À propos</a></li>
+                    <li><a href="#Skills" class="text-gray-800 hover:text-indigo-500 transition-colors">Compétences</a></li>
+                    <li><a href="#Projects" class="text-gray-800 hover:text-indigo-500 transition-colors">Projets</a></li>
+                    <li><a href="#Contact" class="text-gray-800 hover:text-indigo-500 transition-colors">Contact</a></li>
+                </ul>
+
+                <button
+                    type="button"
+                    class="md:hidden inline-flex items-center justify-center rounded-xl border border-sky-100 bg-white/70 px-3 py-2 text-gray-900 shadow-sm hover:bg-white transition"
+                    aria-label="Ouvrir le menu"
+                    aria-controls="mobile-menu"
+                    aria-expanded="false"
+                    data-nav-toggle
+                >
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M4 7H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M4 12H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div
+                id="mobile-menu"
+                class="md:hidden overflow-hidden max-h-0 opacity-0 transition-[max-height,opacity] duration-300 ease-out"
+                data-nav-panel
+            >
+                <ul class="pt-4 pb-2 flex flex-col gap-3">
+                    <li><a href="#accueil" class="block rounded-xl px-4 py-2 text-gray-800 hover:bg-indigo-50 hover:text-indigo-700 transition">Accueil</a></li>
+                    <li><a href="#a-propos" class="block rounded-xl px-4 py-2 text-gray-800 hover:bg-indigo-50 hover:text-indigo-700 transition">À propos</a></li>
+                    <li><a href="#Skills" class="block rounded-xl px-4 py-2 text-gray-800 hover:bg-indigo-50 hover:text-indigo-700 transition">Compétences</a></li>
+                    <li><a href="#Projects" class="block rounded-xl px-4 py-2 text-gray-800 hover:bg-indigo-50 hover:text-indigo-700 transition">Projets</a></li>
+                    <li><a href="#Contact" class="block rounded-xl px-4 py-2 text-gray-800 hover:bg-indigo-50 hover:text-indigo-700 transition">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="accueil" class="h-screen flex items-center justify-center text-center bg-gradient-to-r from-sky-50 via-white to-indigo-50 scroll-mt-24">
+        <div class="max-w-2xl mx-auto px-6 w-full">
+            <div class="bg-white/80 backdrop-blur rounded-3xl shadow-xl border border-sky-100 py-10 px-6">
+                <h1 class="text-4xl md:text-5xl font-bold mb-5 leading-tight">
+                    Salut, je suis <span class="bg-gradient-to-r from-sky-600 to-indigo-600 bg-clip-text text-transparent">Fidinirina Salomi</span>
+                </h1>
+                <h2 class="text-xl md:text-2xl font-semibold text-gray-900">Développeur Full Stack</h2>
+                <p class="text-lg md:text-xl text-gray-600 mt-4 mb-8 leading-relaxed">
+                    Développeur full stack passionné par le web et le mobile. Actuellement en 4ème année d’informatique à l’université ESMIA Innovation, je crée des applications modernes, fiables et agréables à utiliser.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                    <a href="#Projects" class="w-full sm:w-auto bg-gradient-to-r from-sky-500 to-indigo-500 text-white px-6 py-3 rounded-xl shadow-md hover:from-sky-600 hover:to-indigo-600 transition">
+                        Voir mes projets
+                    </a>
+                    <a href="#Contact" class="w-full sm:w-auto bg-white/70 text-indigo-700 px-6 py-3 rounded-xl border border-indigo-200 hover:bg-indigo-50 transition">
+                        Me contacter
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="a-propos" class="h-screen flex items-center justify-center bg-gradient-to-r from-sky-50 via-white to-indigo-50 scroll-mt-24">
+        <div class="max-w-5xl mx-auto px-6 w-full bg-white/80 backdrop-blur rounded-3xl shadow-xl border border-sky-100 py-10">
+            <h2 class="text-3xl font-bold text-center mb-10">
+                <span class="bg-gradient-to-r from-sky-600 to-indigo-600 bg-clip-text text-transparent">À propos de moi</span>
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div class="space-y-4">
+                    <p class="text-gray-600 leading-relaxed">
+                        Je suis un développeur full stack passionné par le développement web et mobile. Après l’obtention de ma licence en informatique à l’ISPM Antsobolo, je poursuis actuellement ma 4ème année en informatique à l’université ESMIA Innovation.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        J’aime transformer une idée en application concrète : une interface soignée, une logique back-end propre et une base de données bien organisée. Je recherche des opportunités pour contribuer à des projets professionnels et continuer à progresser au contact d’équipes et de problématiques réelles.
+                    </p>
+                </div>
+
+                <div class="flex justify-center md:justify-end">
+                    <img src="img/image1.png" alt="Portrait de Fidinirina Salomi" class="w-64 h-64 md:w-72 md:h-80 rounded-2xl object-cover shadow-xl border-4 border-white" data-fallback="portrait">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Skills" class="py-20 bg-gradient-to-b from-indigo-50 via-white to-sky-50 scroll-mt-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-6">
+                <span class="bg-gradient-to-r from-sky-600 to-indigo-600 bg-clip-text text-transparent">Mes compétences</span>
+            </h2>
+            <p class="text-gray-600 text-center max-w-3xl mx-auto mb-12 leading-relaxed">
+                J’utilise un ensemble d’outils front-end et back-end pour créer des applications complètes. Je privilégie une base solide (architecture, lisibilité, bonnes pratiques) et un rendu UI moderne.
+            </p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-white/80 backdrop-blur rounded-2xl shadow-md border border-sky-100 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                    <div class="flex items-center justify-center h-20">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/1200px-HTML5_logo_and_wordmark.svg.png" alt="HTML" class="w-16 h-16 object-contain" data-fallback="icon">
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-center">HTML</h3>
+                </div>
+                <div class="bg-white/80 backdrop-blur rounded-2xl shadow-md border border-sky-100 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                    <div class="flex items-center justify-center h-20">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/1200px-CSS3_logo_and_wordmark.svg.png" alt="CSS" class="w-16 h-16 object-contain" data-fallback="icon">
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-center">CSS</h3>
+                </div>
+                <div class="bg-white/80 backdrop-blur rounded-2xl shadow-md border border-sky-100 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                    <div class="flex items-center justify-center h-20">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/1200px-Unofficial_JavaScript_logo_2.svg.png" alt="JavaScript" class="w-16 h-16 object-contain" data-fallback="icon">
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-center">JavaScript</h3>
+                </div>
+                <div class="bg-white/80 backdrop-blur rounded-2xl shadow-md border border-sky-100 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                    <div class="flex items-center justify-center h-20">
+                        <img src="img/php.webp" alt="PHP" class="w-16 h-16 object-contain" data-fallback="icon">
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-center">PHP</h3>
+                </div>
+                <div class="bg-white/80 backdrop-blur rounded-2xl shadow-md border border-sky-100 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                    <div class="flex items-center justify-center h-20">
+                        <img src="img/symfony_black_03.png" alt="Symfony" class="w-16 h-16 object-contain" data-fallback="icon">
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-center">Symfony</h3>
+                </div>
+                <div class="bg-white/80 backdrop-blur rounded-2xl shadow-md border border-sky-100 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                    <div class="flex items-center justify-center h-20">
+                        <img src="img/java-logo-png_seeklogo-158094.png" alt="Java" class="w-16 h-16 object-contain" data-fallback="icon">
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-center">Java</h3>
+                </div>
+                <div class="bg-white/80 backdrop-blur rounded-2xl shadow-md border border-sky-100 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                    <div class="flex items-center justify-center h-20">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tailwind_CSS_Logo.svg/2048px-Tailwind_CSS_Logo.svg.png" alt="Tailwind CSS" class="w-16 h-16 object-contain" data-fallback="icon">
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-center">Tailwind CSS</h3>
+                </div>
+                <div class="bg-white/80 backdrop-blur rounded-2xl shadow-md border border-sky-100 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                    <div class="flex items-center justify-center h-20">
+                        <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/6/62/MySQL.svg/1200px-MySQL.svg.png" alt="MySQL" class="w-16 h-16 object-contain" data-fallback="icon">
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-center">MySQL</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Projects" class="py-20 bg-gradient-to-b from-white via-sky-50 to-indigo-50 scroll-mt-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-6">
+                <span class="bg-gradient-to-r from-sky-600 to-indigo-600 bg-clip-text text-transparent">Mes projets</span>
+            </h2>
+            <p class="text-gray-600 text-center max-w-3xl mx-auto mb-12 leading-relaxed">
+                Je conçois des projets de bout en bout : analyse du besoin, conception, développement et amélioration continue. J’y mets l’accent sur une expérience utilisateur claire, une base de code maintenable et des fonctionnalités réellement utiles (validation, gestion des erreurs, performance et organisation des données). Voici quelques réalisations et projets en cours qui illustrent mon approche full stack.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <article class="group bg-white/80 backdrop-blur rounded-2xl shadow-md border border-sky-100 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                    <div class="flex items-center justify-center bg-gradient-to-r from-sky-50 via-white to-indigo-50 rounded-xl border border-sky-100 h-44 mb-5 overflow-hidden">
+                        <div class="text-center">
+                            <div class="font-bold text-3xl bg-gradient-to-r from-sky-600 to-indigo-600 bg-clip-text text-transparent">myUniversity</div>
+                            <div class="text-sm text-gray-500 mt-1">ERP universitaire</div>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-center">Projet ERP – Gestion Universitaire <span class="text-indigo-600 font-semibold">(en cours)</span></h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Projet d’<span class="font-medium text-gray-700">Enterprise Resource Planning (ERP)</span> développé dans le cadre du module <span class="font-medium text-gray-700">Technologie Web Avancée</span>. L’objectif est de centraliser la gestion universitaire dans une seule application : suivi des étudiants, organisation des parcours, gestion des inscriptions et consultation rapide des informations. Le projet est réalisé avec <span class="font-medium text-gray-700">Java</span> et <span class="font-medium text-gray-700">Spring Boot</span>, avec une attention particulière portée à la structure (API, couches de services, modèle de données) et à la fiabilité.
+                    </p>
+                    <div class="flex flex-wrap gap-2 justify-center mt-5">
+                        <span class="px-3 py-1 rounded-full text-sm bg-sky-50 text-sky-700 border border-sky-100">Java</span>
+                        <span class="px-3 py-1 rounded-full text-sm bg-indigo-50 text-indigo-700 border border-indigo-100">Spring Boot</span>
+                        <span class="px-3 py-1 rounded-full text-sm bg-gray-50 text-gray-700 border border-gray-100">ERP</span>
+                    </div>
+                </article>
+
+                <article class="group bg-white/80 backdrop-blur rounded-2xl shadow-md border border-sky-100 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+                    <div class="flex items-center justify-center bg-gradient-to-r from-sky-50 via-white to-indigo-50 rounded-xl border border-sky-100 h-44 mb-5 overflow-hidden">
+                        <img src="../Logo/Plan de travail 1.png" alt="Logo SmartBill" class="h-24 object-contain" data-fallback="project">
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-center">SmartBill</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Application web de facturation réalisée dans le cadre de mon stage à l’ORTM Anosy pour l’obtention de mon diplôme de licence en informatique. SmartBill permet de gérer les clients, générer des factures, suivre les paiements et consulter l’historique. J’ai travaillé sur une interface claire (création rapide, recherche, informations lisibles) et une organisation cohérente des données afin de faciliter le suivi et la production de documents prêts à imprimer.
+                        <span class="block mt-3 text-sm text-gray-500">
+                            Développé avec Symfony, MySQL et Tailwind CSS.
+                        </span>
+                    </p>
+                    <div class="flex flex-wrap gap-2 justify-center mt-5">
+                        <span class="px-3 py-1 rounded-full text-sm bg-sky-50 text-sky-700 border border-sky-100">Web app</span>
+                        <span class="px-3 py-1 rounded-full text-sm bg-indigo-50 text-indigo-700 border border-indigo-100">Facturation</span>
+                        <span class="px-3 py-1 rounded-full text-sm bg-gray-50 text-gray-700 border border-gray-100">Stage</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="Contact" class="py-20 bg-gradient-to-b from-indigo-50 via-white to-sky-50 scroll-mt-24">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-6">
+                <span class="bg-gradient-to-r from-sky-600 to-indigo-600 bg-clip-text text-transparent">Contact</span>
+            </h2>
+            <p class="text-gray-600 text-center max-w-3xl mx-auto mb-12 leading-relaxed">
+                Une idée, un projet, une opportunité de collaboration ? Je réponds avec plaisir. Tu peux m’écrire directement par e-mail ou m’envoyer un message via le formulaire.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white/80 backdrop-blur rounded-2xl shadow-md border border-sky-100 p-6">
+                    <h3 class="text-xl font-bold mb-4">Coordonnées</h3>
+                    <div class="space-y-3 text-gray-700">
+                        <a class="flex items-center gap-3 rounded-xl px-4 py-3 bg-gradient-to-r from-sky-50 via-white to-indigo-50 border border-sky-100 hover:shadow-sm transition" href="mailto:fidinirina.salomi@gmail.com">
+                            <span class="font-semibold text-indigo-700">Email</span>
+                            <span class="text-gray-600">salomi.fidinirina21@gmail.com</span>
+                        </a>
+                        <a class="flex items-center gap-3 rounded-xl px-4 py-3 bg-gradient-to-r from-sky-50 via-white to-indigo-50 border border-sky-100 hover:shadow-sm transition" href="tel:+261000000000">
+                            <span class="font-semibold text-indigo-700">Téléphone</span>
+                            <span class="text-gray-600">+261 32 63 636 03</span>
+                        </a>
+                    </div>
+                </div>
+
+                <form
+                    class="bg-white/80 backdrop-blur rounded-2xl shadow-md border border-sky-100 p-6"
+                    action="https://formsubmit.co/salomi.fidinirina21@gmail.com"
+                    method="POST"
+                >
+                    <h3 class="text-xl font-bold mb-4">Envoyer un message</h3>
+                    <div class="grid grid-cols-1 gap-4">
+                        <input type="hidden" name="_subject" value="Nouveau message depuis le Portfolio">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_next" value="index.html#Contact">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1" for="name">Nom</label>
+                            <input id="name" name="Nom" type="text" required placeholder="Votre nom" class="w-full rounded-xl border border-sky-100 bg-white/70 px-4 py-3 outline-none focus:ring-2 focus:ring-indigo-200">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1" for="email">Email</label>
+                            <input id="email" name="Email" type="email" required placeholder="votreemail@gmail.com" class="w-full rounded-xl border border-sky-100 bg-white/70 px-4 py-3 outline-none focus:ring-2 focus:ring-indigo-200">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1" for="message">Message</label>
+                            <textarea id="message" name="Message" rows="5" required placeholder="Décrivez brièvement votre besoin…" class="w-full rounded-xl border border-sky-100 bg-white/70 px-4 py-3 outline-none focus:ring-2 focus:ring-indigo-200"></textarea>
+                        </div>
+                        <button type="submit" class="bg-gradient-to-r from-sky-500 to-indigo-500 text-white px-6 py-3 rounded-xl shadow-md hover:from-sky-600 hover:to-indigo-600 transition">
+                            Envoyer
+                        </button>
+                        <p class="text-sm text-gray-500">
+                            Envoi réel activé via FormSubmit. La première fois, tu devras confirmer l’adresse e-mail de réception.
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-6">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <p>
+                © 2026 Salomi Fidinirina.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
